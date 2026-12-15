@@ -70,9 +70,24 @@ body:
     validations:
       required: true
   - type: input
+    id: mc
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod loader
+      options:
+        - NeoForge
+    validations:
+      required: true
+  - type: input
     id: versions
     attributes:
-      label: NeoForge, MineColonies and Xaero's Minimap / World Map versions
+      label: Loader, MineColonies and Xaero's Minimap / World Map versions
       placeholder: "NeoForge 21.1.262, MineColonies 1.1.1403, Xaero's Minimap 26.6.0, Xaero's World Map 1.47.0"
     validations:
       required: true
